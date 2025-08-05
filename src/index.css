@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Professional Invoice Generator Design System */
+
+@layer base {
+  :root {
+    /* Base colors - Cleaner, neutral background (no yellow tint) */
+    --background: 210 40% 98.5%; /* Pure cool gray-white, no warmth */
+    --foreground: 220 13% 15%;   /* Dark slate for readability */
+
+    /* Card and surface colors - Removed yellowish tint */
+    --card: 210 40% 98.5%;       /* Matches background for flush look */
+    --card-foreground: 220 13% 18%;
+
+    --popover: 210 40% 98.5%;
+    --popover-foreground: 220 13% 18%;
+
+    /* Brand colors - Professional blue palette */
+    --primary: 219 60% 30%;
+    --primary-foreground: 255 255 255;
+    --primary-light: 219 70% 45%;
+    --primary-dark: 219 60% 20%;
+
+    /* Secondary & muted - Neutral cool gray, no yellow */
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 220 13% 20%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 12% 45%;
+
+    /* Accent and status colors */
+    --accent: 142 60% 40%;
+    --accent-foreground: 255 255 255;
+    --success: 142 60% 40%;
+    --success-foreground: 255 255 255;
+    --warning: 38 70% 50%; /* Softer amber, but less prominent */
+    --warning-foreground: 255 255 255;
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 255 255 255;
+
+    /* UI elements - Crisp and clean */
+    --border: 210 40% 88%;
+    --input: 210 40% 96%;
+    --ring: 219 60% 30%;
+  }
+
+  .dark {
+    /* Dark mode - already neutral, slight refinement */
+    --background: 222.2 12% 12%;
+    --foreground: 210 15% 85%;
+
+    --card: 224 10% 14%;
+    --card-foreground: 210 15% 85%;
+
+    --popover: 224 10% 14%;
+    --popover-foreground: 210 15% 85%;
+
+    --secondary: 220 10% 20%;
+    --muted: 220 10% 20%;
+    --border: 220 10% 20%;
+    --input: 220 10% 20%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
